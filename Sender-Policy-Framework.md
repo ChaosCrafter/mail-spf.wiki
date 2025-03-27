@@ -1,9 +1,9 @@
-<table style="background-color: #ffffff">
+<table>
 <tr>
 <th> Good </th>
 <th> Bad </th>
 </tr>
-<tr>
+<tr style="background-color: #ffffff">
 <td>
 <div style="background-color: #ffeaea;margin-bottom:0.7em;margin-left:0.35em;margin-right:0.35em;">
 
