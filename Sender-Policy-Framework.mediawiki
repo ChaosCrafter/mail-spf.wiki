@@ -5,6 +5,7 @@
 </tr>
 <tr>
 <td>
+<div>
 
 ```c++
 int foo() {
@@ -13,6 +14,17 @@ int foo() {
 }
 ```
 
+</div>
+<div>
+
+```c++
+int foo() {
+    int result = 4;
+    return result;
+}
+```
+
+</div>
 </td>
 <td>
 
