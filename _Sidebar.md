@@ -11,6 +11,6 @@
 * [Hosted Software](http://www.open-spf.org/Software/)
 * [Specifications](http://www.open-spf.org/Specifications/)
 * [Implementations](http://www.open-spf.org/Implementations/)
-###[Support](http://www.open-spf.org/Support/)
+### [Support](http://www.open-spf.org/Support/)
 * [Forums](http://www.open-spf.org/Forums/)
 * [Tools](http://www.open-spf.org/Tools/)
