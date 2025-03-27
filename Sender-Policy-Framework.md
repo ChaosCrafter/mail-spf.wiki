@@ -1,4 +1,4 @@
-<table>
+<table style="background-color: #ffffff">
 <tr>
 <th> Good </th>
 <th> Bad </th>
@@ -7,7 +7,8 @@
 <td>
 <div style="background-color: #ffeaea;margin-bottom:0.7em;margin-left:0.35em;margin-right:0.35em;">
 
-About SPF
+# About SPF
+
 Welcome to the Sender Policy Framework project!
 Read an introduction to what SPF is, or about how SPF fits into the bigger picture of e-mail authentication.
 
